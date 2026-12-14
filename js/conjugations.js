@@ -1142,7 +1142,7 @@ function get_conjugation(word, tags, tail) {
 					no_j_insert = true;
 				}
 
-				if (word.endsWith("nga") || word.endsWith("ngja") || word.endsWith("na") || word.endsWith("ma")) {
+				if (word.endsWith("nga") || word.endsWith("ngja") || word.endsWith("na") || word.endsWith("ma") || word.endsWith("nja") || word.endsWith("mja")) {
 					conjugation = verb_conjugations.weak_d_i;
 				} else if (word.endsWith("ga") || word.endsWith("gja")) {
 					conjugation = verb_conjugations.weak_dh2_i;
