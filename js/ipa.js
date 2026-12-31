@@ -121,6 +121,7 @@ const ipa_dict = {
 	"-ung": "uŋk",
 	"-yng": "yŋk",
 	"-øng": "œŋk",
+	"-æng": "aiŋk",
 
 	"-ingl": "iŋkl̥",
 
@@ -175,6 +176,8 @@ const ipa_dict_regional = {
 	"-ang": "aŋk",
 	"eng": "ɛŋg",
 	"-eng": "ɛŋk",
+	"æng": "æiŋg",
+	"-æng": "æiŋk",
 
 	"engj": "ɛŋc",
 
