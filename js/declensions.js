@@ -264,6 +264,12 @@ const special_declensions = {
 		"", "", "miðvrøldum", "miðvrøldunum",
 		"", "", "miðvralda", "miðvraldanna",
 	],
+	nátt: [
+		"nátt", "náttin", "nøtr", "nøtrnar",
+		"nátt", "náttuna", "nøtr", "nøtrnar",
+		"nátt", "náttunni", "náttum", "náttunum",
+		"náttar", "náttarinnar", "nátta", "náttanna",
+	],
 	røk: [
 		"", "", "røk", "røkin",
 		"", "", "røk", "røkin",
