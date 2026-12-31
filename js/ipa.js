@@ -14,11 +14,11 @@ const ipa_dict = {
 
 	"íu": "iːjʉ",
 
-	"æ": "aiː",
+	"æ": "æː",
 	"ø": "œː",
 	"œ": "ɤiː",
 
-	"æi": "aiːjɪ",
+	"æi": "æːjɪ",
 
 	"ei": "eiː",
 	"ey": "eyː",
@@ -115,13 +115,14 @@ const ipa_dict = {
 	"ung": "uŋg",
 	"yng": "yŋg",
 	"øng": "œŋg",
+	"æng": "æŋk",
 	"-ang": "ɑuŋk",
 	"-eng": "eiŋk",
 	"-ing": "iŋk",
 	"-ung": "uŋk",
 	"-yng": "yŋk",
 	"-øng": "œŋk",
-	"-æng": "aiŋk",
+	"-æng": "æŋk",
 
 	"-ingl": "iŋkl̥",
 
@@ -140,12 +141,12 @@ const ipa_dict = {
 const ipa_dict_regional = {
 	"a": "a",
 	"o": "ɔ",
-	"æ": "æiː",
+	"æ": "aiː",
 	"œ": "ɑiː",
 
 	"u": "ʊ",
 	"íu": "iːjʊ",
-	"æi": "æiːje",
+	"æi": "aiːje",
 
 	"ey": "ʌɪː",
 	"eirr": "eiʀː",
@@ -176,8 +177,8 @@ const ipa_dict_regional = {
 	"-ang": "aŋk",
 	"eng": "ɛŋg",
 	"-eng": "ɛŋk",
-	"æng": "æiŋg",
-	"-æng": "æiŋk",
+	"æng": "aiŋg",
+	"-æng": "aiŋk",
 
 	"engj": "ɛŋc",
 
