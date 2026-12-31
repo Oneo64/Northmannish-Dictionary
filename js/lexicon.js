@@ -3191,7 +3191,7 @@ const entries = {
 	"ergi-ligr": ["adjective", "cowardly, effeminate, unmanly"],
 	"erja": ["verb", "to plow, to plough, to till"],
 	"Esrelu-veldi": ["neuter noun", "Esrela (a kingdom in Myrkjørð)"],
-	"ess": ["conjunction", "when, whenever (not a question word)", "", ["Ok ess dó hann, grátu øllu vrøldin. = And when he died, the whole world cried."]],
+	"ess": ["conjunction", "when, whenever (not a question word)", "", ["Ok ess dó hann, grátuðu øllu vrøldin. = And when he died, the whole world cried."]],
 	"etta": ["verb", "to eat, to consume", "strong verb b"],
 	"eyga": ["neuter noun", "eye (anatomy)"],
 	"eyki": ["masculine noun", "pain, ache"],
